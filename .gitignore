@@ -1,0 +1,22 @@
+# Dependencies (none currently, but future-proofing)
+node_modules/
+
+# Environment — NEVER commit your real API key
+.env
+
+# Runtime data
+data/store.json
+data/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Vercel
+.vercel/
